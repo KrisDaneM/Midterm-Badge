@@ -1,0 +1,39 @@
+/* Card container */
+.page-card {
+  background: white;
+  border-radius: 6px;
+  padding: 20px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+  margin-bottom: 20px;
+}
+
+/* Section heading with icon */
+h2 {
+  font-size: 1.8rem;
+  margin-bottom: 10px;
+  display: flex;
+  align-items: center;
+}
+
+h2::before {
+  content: "🏠";
+  margin-right: 8px;
+}
+
+/* Latest updates list */
+ul {
+  list-style: disc inside;
+  margin-top: 12px;
+}
+
+ul li {
+  margin-bottom: 8px;
+  line-height: 1.4;
+}
+
+/* Truncated body text */
+ul li p {
+  margin: 4px 0 0 24px;
+  font-size: 0.95rem;
+  color: #555;
+}

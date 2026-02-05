@@ -1,0 +1,19 @@
+<section class="page-card">
+  <h2>✉ Contact</h2>
+
+  <label>Name *</label>
+  <input type="text" [(ngModel)]="name" class="form-input" />
+
+  <label>Email *</label>
+  <input type="email" [(ngModel)]="email" class="form-input" />
+
+  <label>Message</label>
+  <textarea [(ngModel)]="message" class="form-input"></textarea>
+
+  <button type="button">Submit</button>
+
+  <h3>Form Preview</h3>
+  <p><strong>Name:</strong> {{ name | uppercase }}</p>
+  <p><strong>Email:</strong> {{ email }}</p>
+  <p><strong>Message:</strong> {{ message | slice:0:80 }}...</p>
+</section>

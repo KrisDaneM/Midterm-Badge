@@ -1,0 +1,11 @@
+.form-input {
+  width: 100%;
+  padding: 8px;
+  margin: 10px 0;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+}
+
+.service-item h4 {
+  margin-bottom: 4px;
+}

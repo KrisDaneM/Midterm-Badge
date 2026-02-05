@@ -1,0 +1,28 @@
+<section class="page-card">
+  <h2>📋 Services</h2>
+
+  <input
+    type="text"
+    placeholder="Search by title or body..."
+    [formControl]="searchControl"
+    class="search-box"
+  />
+
+  <div *ngIf="filteredPosts$ | async as posts; else loading">
+    <div *ngIf="posts.length; else noResults">
+      <div *ngFor="let post of posts" class="service-item">
+        <h4>{{ post.title }}</h4>
+        <p>{{ post.body | truncate:100 }}</p>
+        <hr />
+      </div>
+    </div>
+  </div>
+
+  <ng-template #loading>
+    <p>Loading services...</p>
+  </ng-template>
+
+  <ng-template #noResults>
+    <p>No results found.</p>
+  </ng-template>
+</section>

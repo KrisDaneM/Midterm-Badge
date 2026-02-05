@@ -1,0 +1,13 @@
+<section class="page-card">
+  <h2>🏠 Home</h2>
+
+  <p>Welcome! This portal pulls remote records and shares them across pages.</p>
+
+  <h3>Latest Updates</h3>
+  <ul>
+    <li *ngFor="let post of latestPosts$ | async">
+      <strong>{{ post.title | uppercase }}</strong>
+      <p>{{ post.body | slice:0:80 }}...</p>
+    </li>
+  </ul>
+</section>
